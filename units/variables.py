@@ -73,3 +73,34 @@ x = 5
 y = x
 
 print(y)
+
+#10.Using Variables in Calculations
+
+a = 10
+b = 3
+
+sum = a + b
+multi = a * b
+div = a / b
+
+print(sum)
+print(multi)
+print(div)
+
+#11.Variables Input from User
+
+name = input("What is your name?")
+age = input("What is your age?")
+
+print("Name:", name)
+print("Age:", age)
+
+
+#12.Change Variable Type (Type Casting)
+
+x = "100"
+print(type(x))
+
+x = int(x)
+print(type(x))
+
