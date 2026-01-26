@@ -44,4 +44,32 @@ print(y)
 a,b,c = 1,2,3
 print(a,b,c)
 
-#
+#6.Same Value to Multiple Variables
+
+x = y = z = 100
+print(x,y,z)
+
+#7.Swapping Variables
+
+a = 10
+b = 20
+
+a,b = b,a
+print(a)
+print(b)
+
+#8.Variable Memory Address (id())
+
+x = 10
+a = 10
+y = 20
+
+print(id(x)) #Same memory address
+print(id(a)) #Same memory address
+print(id(y))
+
+#9.Variable Depends on Another Variable
+x = 5
+y = x
+
+print(y)
