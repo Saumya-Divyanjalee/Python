@@ -5,13 +5,18 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="6ee05d86-53f7-4d94-82e4-b47d79e7bffe" name="Changes" comment="python variables">
-      <change afterPath="$PROJECT_DIR$/practice_one/age_cal.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/practice_one/simple_cal.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/practice_one/voting_eligibility.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/units/string.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/practice_one/average.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/practice_one/average_3_numbers.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/practice_one/exam_eligibility.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/practice_one/highest_mark.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/practice_one/larger_number.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/practice_one/pass_fail.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/practice_one/positive_negative_zero.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/practice_one/student.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/practice_one/total_average_grade.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/practice_one/username_password_validation.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/first.py" beforeDir="false" afterPath="$PROJECT_DIR$/units/first.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/variables.py" beforeDir="false" afterPath="$PROJECT_DIR$/units/variables.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/practice_one/voting_eligibility.py" beforeDir="false" afterPath="$PROJECT_DIR$/practice_one/voting_eligibility.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -54,10 +59,20 @@
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "Python.age_cal.executor": "Run",
     "Python.app.executor": "Run",
+    "Python.average.executor": "Run",
+    "Python.average_3_numbers.executor": "Run",
     "Python.first.executor": "Run",
+    "Python.highest_mark.executor": "Run",
+    "Python.larger_number.executor": "Run",
+    "Python.pass_fail.executor": "Run",
+    "Python.positive_negative_zero.executor": "Run",
     "Python.simple_cal.executor": "Run",
     "Python.string.executor": "Run",
+    "Python.student.executor": "Run",
+    "Python.total_average_grade.executor": "Run",
+    "Python.username_password_validation.executor": "Run",
     "Python.variables.executor": "Run",
+    "Python.voting_eligibility.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
@@ -119,7 +134,15 @@
       <option name="project" value="LOCAL" />
       <updated>1769436221730</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL-00005" summary="python variables">
+      <option name="closed" value="true" />
+      <created>1769440037718</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1769440037718</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
